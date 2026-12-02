@@ -1,5 +1,5 @@
-# REDrug
-### REDrug: a framework for screening immunotherapy-sensitizing compounds in CRC using immunotherapy-potentiating transcriptional signatures
+# SynSig-Drug 
+### A synergistic signature-based computational framework identifies immune-sensitizing compounds for colorectal cancer
 
 ### Difference Analysis
 $ ./Rversion1.2.R de_analyse 11 ./deanalysis/GSE174252/data_deanalysis 0 ./deanalysis/GSE174252/feature_deanalysis > ./deanalysis/GSE174252/err.txt 2>&1 &
